@@ -43,7 +43,7 @@ class decision_maker(Node):
 
         self.reachThreshold=0.1
 
-        self.localizer=localization(rawSensors) #select particleFilter or rawSensors
+        self.localizer=localization(particleFilter) #select particleFilter or rawSensors
 
         self.kinematics=mecanum_kinematics(wheel_radius=0.05, lx=0.10, ly=0.10, max_wheel_speed=12.0)
         
