@@ -25,11 +25,11 @@ class mecanum_kinematics:
         r = self.r
         x = self.lx
         y = self.ly
-        fl = (1/r) * (((1)*vx)+((-1)*vy)+((-y-x)*w))
-        fr = (1/r) * (((1)*vx)+((1)*vy)+((y+x)*w))
-        rl = (1/r) * (((1)*vx)+((1)*vy)+((-y-x)*w))
-        rr = (1/r) * (((1)*vx)+((-1)*vy)+((y+x)*w))
-        return np.array([fl, fr, rl, rr])
+        w_fl = (1/r) * (((1)*vx)+((-1)*vy)+((-y-x)*w))
+        w_fr = (1/r) * (((1)*vx)+((1)*vy)+((y+x)*w))
+        w_rl = (1/r) * (((1)*vx)+((1)*vy)+((-y-x)*w))
+        w_rr = (1/r) * (((1)*vx)+((-1)*vy)+((y+x)*w))
+        return np.array([w_fl, w_fr, w_rl, w_rr])
 
 
     # Scale ALL the wheels by the same factor so that the fastest one respects
